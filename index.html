@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Creative Studio Back End</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CREATIVE STUDIO | Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-wrapper">
+        <header class="main-header" id="app-header" style="display: none;">
+            <div class="profile-hub" id="profileHub">
+                <div class="avatar-icon">👤</div>
+                <div id="detailsMenu" class="details-dropdown">
+                    <p><strong>Studio:</strong> <span id="user-biz"></span></p>
+                    <p><strong>ID:</strong> <span id="user-id"></span></p>
+                    <hr>
+                    <button onclick="logout()" class="logout-btn">Log Out</button>
+                </div>
+            </div>
+            <h1 class="hero-brand">CREATIVE STUDIO</h1>
+            <p class="sub-text">Project Dashboard</p>
+            <div class="header-divider"></div>
+        </header>
+
+        <section id="login-screen" class="container">
+            <h1 class="hero-brand">CREATIVE STUDIO</h1>
+            <div class="auth-card">
+                <form id="creatorLoginForm">
+                    <input type="email" id="email" placeholder="Email" required>
+                    <input type="password" id="password" placeholder="Password" required>
+                    <input type="text" id="bizName" placeholder="Business Name" required>
+                    <input type="text" id="sysID" placeholder="System ID" required>
+                    <button type="submit" class="btn-primary">Access Dashboard</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="dashboard-screen" class="container" style="display: none;">
+            <h2 class="grid-title">Incoming Requests</h2>
+            <div id="status-indicator" class="status-msg">Connecting to Firebase...</div>
+            <div id="project-grid" class="project-grid"></div>
+        </section>
+
+        <div id="project-modal" class="modal">
+            <div id="modal-blur-bg" class="modal-bg-blur"></div>
+            <div class="modal-content">
+                <div id="modal-data"></div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
+    <script type="module" src="./script.js"></script>
+
+  </body>
+  
+</html>
